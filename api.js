@@ -2,7 +2,7 @@ import express from 'express'
 
 const app = express()
 const cors=cors();
-
+const PORT = process.env.PORT || 3000;
 app.get('/', (req, res) => {
   res.send('Hello World')
 })
@@ -15,6 +15,6 @@ app.get('/students', (req, res) => {
   res.send(data)
 })
 
-app.listen(1234, () => {
-  console.log('Server is running on http://localhost:3000')
+app.listen(PORT, () => {
+  console.log('SERVER IS RINNING')
 })
